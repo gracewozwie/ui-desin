@@ -1,0 +1,166 @@
+.container{
+  height: 90%;
+  background-color:white;
+  margin: 20px;
+  border-radius:20px;
+  padding-left: 50px;
+  padding-right: 50px ;
+}
+.header{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav ul{
+  display: flex;
+  flex-direction: row;
+  list-style-type:none;
+  gap: 30px;
+  margin-right: 
+  50px;
+}
+
+.link{
+  text-decoration: none;
+  font-size: 20px;
+  color:#002;
+}
+
+#home{
+  color: blue;
+}
+
+.sign-up{
+  background-color: blue;
+  border-radius: 5px;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+.log{
+  padding: 10px 20px;
+  color: black;
+  border: none;
+  cursor: pointer;
+  background-color: white;
+  font-weight: bold;
+}
+.action{
+  color: grey;
+}
+.banner-box{
+  width: 65%;
+}
+.content{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+}
+.content-box{
+  max-width: 50%;
+}
+.image{
+  max-width: 300px;
+  border-radius: 20px;
+}
+.bold{
+  font-weight: bold;
+  font-size: 50px;
+  line-height: 1.2;
+}
+.action{
+  margin-top: 30px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.try-free{
+  background-color: blue;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-weight: bold;
+}
+.get-started{
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: black;
+  border: 1px solid black;
+  font-weight: bold;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.view{
+  text-align:center ;
+  padding-top:20px ;
+}
+.logo{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: none;
+
+  gap: 20px;
+}
+.parttwo{
+  background-color:beige;
+}
+.project{
+  padding-top: 20px;
+}
+.project{
+  text-align: center;
+  margin-bottom: 2px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #003;
+  margin-bottom: 10px;
+}
+.page{
+  text-align: center;
+  margin-top: 0;
+  color: gray;
+  margin-bottom: 40px;
+}
+.card{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  }
+  .subcard{
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    width: 20%;
+    height: 5%;
+  }
+  .two{
+    color: gray;
+    padding: 2px;
+  }
+  .parag{
+    color: orange;
+    padding: 2px;
+  }
+  .button{
+    background-color: rgb(46, 46, 244);
+    color: white;
+    border-radius: 10px;
+    padding:5px;
+    width: 95%;
+    text-align: center;
+    font-weight: bold;
+    border: none;
+  }
